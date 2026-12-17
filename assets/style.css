@@ -65,3 +65,9 @@ th{background:var(--panel)}
 
 footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;text-align:center;padding:1.5rem 1rem}
 @media (max-width:560px){body{font-size:16px} h1{font-size:1.55rem} ol.steps>li{padding-left:2.6rem}}
+
+/* 截圖 */
+figure.shot{margin:1rem auto;max-width:340px;text-align:center}
+figure.shot img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
+figure.shot.wide{max-width:420px}
+figure.shot figcaption{color:var(--muted);font-size:.85rem;margin-top:.4rem}
