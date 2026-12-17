@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>下載｜跑車高手</title>
+<title>下載與安裝｜跑車高手</title>
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
@@ -18,10 +18,84 @@
 </div></header>
 
 <main>
-<h1>下載</h1>
-<p class="lead">這一頁準備中。之後會放朋友版 APK 的下載連結與更新紀錄。</p>
-<div class="note"><strong>朋友版需要授權碼</strong>安裝後打開設定，最上面「授權」有這支手機的裝置碼，傳給發授權碼的人，拿到授權碼貼上即可使用。</div>
-<p>已經安裝的人，可以在 App 設定最上面按「檢查更新」直接更新。</p>
+<h1>下載與安裝</h1>
+<p class="lead">「跑車高手（朋友版）」的 Android 安裝檔與第一次設定步驟。整個流程大約 10 分鐘。</p>
+
+<div class="card" style="text-align:center">
+  <p style="margin:.2rem 0 .8rem"><b>跑車高手（朋友版）</b> <span class="tag">版本 0.29.3</span></p>
+  <a href="https://github.com/hatena128-cmyk/taxi-helper/releases/latest/download/taxi-helper-friend.apk" style="display:inline-block;background:var(--accent);color:var(--bg);font-weight:700;text-decoration:none;padding:.7rem 1.6rem;border-radius:10px">下載 APK</a>
+  <p style="color:var(--muted);font-size:.85rem;margin:.8rem 0 0">建議直接用<b>手機</b>打開這頁下載。僅支援 Android；以三星手機開發與測試。</p>
+</div>
+
+<div class="card toc"><strong>目錄</strong>
+<ol>
+  <li><a href="#install">安裝</a></li>
+  <li><a href="#license">取得授權碼</a></li>
+  <li><a href="#perm">開啟權限</a></li>
+  <li><a href="#first">第一次使用</a></li>
+  <li><a href="#update">更新與續期</a></li>
+  <li><a href="#faq">常見問題</a></li>
+</ol></div>
+
+<h2 id="install">1. 安裝</h2>
+<ol class="steps">
+  <li><strong>下載</strong>用手機按上面的「下載 APK」。瀏覽器若提醒「這類檔案可能有害」，按<span class="path">仍要下載</span>。</li>
+  <li><strong>允許安裝</strong>下載完點開檔案。第一次會說「基於安全性，手機不允許安裝不明來源的應用程式」，按<span class="path">設定</span> → 打開<span class="path">允許此來源</span>，再按返回。</li>
+  <li><strong>安裝</strong>按<span class="path">安裝</span>。如果 Play 安全防護跳出「無法辨識的應用程式」，按<span class="path">更多詳細資料</span> → <span class="path">仍要安裝</span>。</li>
+  <li><strong>開啟</strong>裝好後桌面會有<span class="path">跑車高手（朋友版）</span>。它是獨立的 App，不會影響手機上其他 App。</li>
+</ol>
+
+<h2 id="license">2. 取得授權碼</h2>
+<p>朋友版要有授權碼才會運作，沒有授權時只會顯示畫面，不會判斷、也不會點任何東西。</p>
+<ol class="steps">
+  <li><strong>複製裝置碼</strong>打開 App → 右上角齒輪進設定 → 最上面<span class="path">授權</span>那一格有<span class="path">這支手機的裝置碼</span>（像 <code>XXXX-XXXX-XXXX</code>），按<span class="path">複製裝置碼</span>。</li>
+  <li><strong>傳給發授權碼的人</strong>把裝置碼用 LINE 傳給給你這個網址的人。</li>
+  <li><strong>貼上授權碼</strong>收到一長串授權碼後，貼到<span class="path">貼上授權碼</span>欄位，按<span class="path">儲存授權碼</span>。顯示「有效，到 某年某月某日」就完成了。</li>
+</ol>
+<div class="note"><strong>授權碼綁這支手機</strong>預設 30 天有效，快到期時再傳一次裝置碼換新的。換手機或手機重設後裝置碼會變，要重新申請。</div>
+
+<h2 id="perm">3. 開啟權限</h2>
+<p>回到 App 首頁，上面會出現「有權限需要處理」，點進去照著開。下面是每一項的用途：</p>
+
+<h3>允許受限制的設定（Android 13 以上，先做這步）</h3>
+<p>從網路下載的 App，系統預設不讓它開無障礙服務。請先到手機<span class="path">設定</span> → <span class="path">應用程式</span> → <span class="path">跑車高手（朋友版）</span> → 右上角<span class="path">⋮</span> → <span class="path">允許受限制的設定</span>，驗證指紋或密碼。</p>
+<div class="tip"><strong>找不到這個選項？</strong>先去無障礙設定試著打開一次（會被擋），再回到應用程式資訊頁，⋮ 選單裡就會出現。</div>
+
+<table>
+  <tr><th>權限</th><th>用途</th><th>怎麼開</th></tr>
+  <tr><td><b>無障礙服務</b>（必要）</td><td>讀叫車 App 的派單畫面、按接單。</td><td>按<span class="path">開啟無障礙設定頁</span> → <span class="path">已安裝的應用程式</span> → 跑車高手（朋友版）→ 打開 → 允許。</td></tr>
+  <tr><td><b>通知</b>（必要）</td><td>顯示常駐通知和通知上的停止按鈕。</td><td>按<span class="path">允許</span>。</td></tr>
+  <tr><td><b>通知存取權</b>（建議）</td><td>載客中收起其他平台的派單通知；不讀取、不記錄通知內容。</td><td>按<span class="path">開啟通知存取權設定頁</span> → 找到跑車高手（朋友版）→ 打開。</td></tr>
+  <tr><td><b>排除電池最佳化</b>（建議）</td><td>避免長時間在背景時被系統關掉。</td><td>按<span class="path">開啟電池最佳化設定頁</span> → 電池 → 選<span class="path">不受限制</span>。</td></tr>
+  <tr><td><b>位置</b>（可選）</td><td>只有填了自己的 Google 金鑰、又打開「呼叫小黃到客人時間也用 Google API」才需要。</td><td>在設定頁那個開關下面按允許。</td></tr>
+</table>
+
+<h2 id="first">4. 第一次使用</h2>
+<ol class="steps">
+  <li><strong>先確認叫車 App</strong>你要跑的平台司機端 App 都已經登入好。</li>
+  <li><strong>先用測試模式</strong>設定頁打開<span class="path">只判斷、不點擊（測試用）</span>：App 只判斷、只唸結果，不會按任何東西。跑一陣子確認判斷合你的意，再關掉這個開關。</li>
+  <li><strong>設好接單條件</strong>設定頁上方點平台按鈕，逐一檢查每個平台的門檻（到客人幾分鐘內、行程幾公里以上等）。Uber 記得在<span class="path">我的 Uber 有的車種</span>勾你真的有的車種。</li>
+  <li><strong>首頁開平台</strong>首頁平台燈號點亮你要讓 App 處理的平台，按<span class="path">開始</span>。</li>
+  <li><strong>記住緊急停止</strong>任何時候都可以：首頁右上停止鈕、通知上的停止、快速設定磚、紅色浮動停止鈕，或 1.5 秒內連按音量下 3 次。</li>
+</ol>
+<div class="note"><strong>不是三星手機？</strong>計程車平台（55688、大都會、呼叫小黃）要查行程里程，非三星手機請一定要<a href="api-key.html">申請自己的 Google 金鑰</a>，不然這些平台的單一律不接。三星手機可以不申請。</div>
+<div class="warn"><strong>使用前請注意</strong>各叫車平台的條款可能不允許自動接單，有被停權的風險，使用與否請自行評估。</div>
+
+<h2 id="update">5. 更新與續期</h2>
+<ul>
+  <li><b>更新</b>：設定最上面按<span class="path">檢查更新</span>，有新版就按<span class="path">下載並安裝</span>，在系統畫面按安裝（第一次要允許這個 App 安裝 App）。也可以回這頁重新下載，直接蓋過去安裝，設定和授權都會保留。</li>
+  <li><b>續期</b>：授權快到期時，把裝置碼再傳一次，換新的授權碼貼上即可。</li>
+</ul>
+
+<h2 id="faq">6. 常見問題</h2>
+<h3>無障礙服務開了，一直被關掉</h3>
+<p>確認有排除電池最佳化（選「不受限制」）。三星手機也可以到<span class="path">設定</span> → <span class="path">電池</span> → <span class="path">背景使用限制</span>，把跑車高手加進「永不休眠的應用程式」。</p>
+<h3>重開機後沒反應</h3>
+<p>重開機後要打開 App 再按一次<span class="path">開始</span>。</p>
+<h3>都不接單</h3>
+<p>依序檢查：授權有沒有過期、首頁是不是「已停止」或「暫停中」、是不是卡在「載客中」、平台燈號有沒有亮、「只判斷、不點擊」是不是還開著。</p>
+<h3>安裝新版時說「套件與現有套件衝突」</h3>
+<p>請只從這個網頁或 App 內更新下載，不要裝別人轉傳的版本。</p>
 </main>
 
 <footer class="site">跑車高手 · 個人使用輔助工具</footer>
