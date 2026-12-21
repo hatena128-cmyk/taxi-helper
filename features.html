@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>功能介紹｜跑車高手</title>
+<meta name="description" content="跑車高手完整功能介紹：六個叫車平台的接單規則、載客中自動切換、緊急停止與安全機制。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">跑車高手</a>
+  <nav>
+    <a href="index.html">首頁</a>
+    <a href="features.html" class="active">功能介紹</a>
+    <a href="guide.html">使用說明</a>
+    <a href="api-key.html">申請 Google 金鑰</a>
+    <a href="download.html">下載</a>
+  </nav>
+</div></header>
+
+<main>
+<h1>功能介紹</h1>
+<p class="lead">跑車高手是給同時跑多個叫車平台的司機用的 Android App。它在手機上看派單畫面，照你設定的條件判斷，符合才幫你按接單；不符合可以幫你按放棄；看不清楚就什麼都不動。</p>
+
+<div class="card toc"><strong>目錄</strong>
+<ol>
+  <li><a href="#idea">設計原則</a></li>
+  <li><a href="#boxes">接單條件怎麼設</a></li>
+  <li><a href="#platforms">各平台重點</a></li>
+  <li><a href="#reserve">預約單</a></li>
+  <li><a href="#area">指定行政區與下車點黑名單</a></li>
+  <li><a href="#profiles">設定組</a></li>
+  <li><a href="#home">首頁</a></li>
+  <li><a href="#trip">接單後、載客中、空車</a></li>
+  <li><a href="#auto">自動化小幫手</a></li>
+  <li><a href="#safety">安全機制與緊急停止</a></li>
+  <li><a href="#privacy">隱私與連網</a></li>
+  <li><a href="#need">使用需求與限制</a></li>
+</ol></div>
+
+<h2 id="idea">設計原則</h2>
+<div class="grid">
+  <div class="card"><h3>寧可漏接，不可誤接</h3><p>每張單只有三種結果：接、不接、不確定。不確定一律不接，也不按放棄。</p></div>
+  <div class="card"><h3>在手機上判斷</h3><p>規則在手機本機算，不靠雲端 AI，反應快、不受網路影響。</p></div>
+  <div class="card"><h3>隨時能停</h3><p>通知列、快速設定磚、浮動強制停止鈕都能馬上停止；重開機也維持停止。</p></div>
+</div>
+
+<h2 id="boxes">接單條件怎麼設</h2>
+<figure class="shot"><img src="img/f-boxes.jpg" alt="平台大框：勾起來的小框任一成立就接" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>平台大框：勾起來的小框任一成立就接</figcaption></figure>
+<p>設定頁上方有平台分頁，每個平台一個大框，裡面是幾個小框。<b>勾起來的小框，任何一個成立就接</b>；都不成立就不接（有開「不接時自動放棄」才會按放棄）。</p>
+<table>
+  <tr><th>小框</th><th>什麼時候接</th></tr>
+  <tr><td>極近</td><td>到客人在 1～3 分鐘內（LINE GO 用公尺）。</td></tr>
+  <tr><td>里程判斷</td><td>上車到下車的開車里程夠長，而且到客人不超過上限。</td></tr>
+  <tr><td>高里程判斷</td><td>行程很長（例如 40 公里以上），到客人遠一點也接。</td></tr>
+  <tr><td>長途標籤</td><td>卡片上有平台的長途標籤：Uber「長途行程」、55688「長趟」、178「微搬家」、LINE GO「高單價」、Bolt「過路費」。</td></tr>
+  <tr><td>加成判斷</td><td>加成或小費達門檻。</td></tr>
+  <tr><td>無縫（55688）</td><td>載客中的無縫單，行程夠長才接。</td></tr>
+  <tr><td>飯店（Uber）</td><td>上車點在飯店名冊裡（內建臺北市旅館，也能自己加）。</td></tr>
+  <tr><td>沒有下車地址就放棄</td><td>55688、178、呼叫小黃沒寫下車地址的單直接放棄。</td></tr>
+</table>
+<ul>
+  <li>里程、到客人時間、加成、預估金額都用<b>滑桿</b>調：里程 6～50 公里、到客人 1～30 分（最左邊「不看」）、加成 0～500 元、預估金額 0～3000 元、LT 距離 0～5000 公尺。</li>
+  <li>會互相打架的數字會直接提醒。</li>
+  <li>改完離開設定頁會問要不要儲存，不存就全部還原。</li>
+</ul>
+<figure class="shot"><img src="img/f-sliders.jpg" alt="里程、到客人時間用滑桿調" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>里程、到客人時間用滑桿調</figcaption></figure>
+<div class="note"><strong>里程怎麼查</strong>計程車平台的卡片通常只寫「到客人多遠」，所以 App 用上車、下車地址查<b>實際開車距離</b>：有 Google 金鑰時用 Google 路線查詢（約 1 秒），沒有或失敗時開 Google 地圖小視窗讀（約 2～3 秒）。地址對不準時只拿來判斷不接，不會因此接單。詳見<a href="api-key.html">申請 Google 金鑰</a>。</div>
+
+<h2 id="platforms">各平台重點</h2>
+<p>六個平台各自開關（首頁平台燈號）。</p>
+
+<h3>Uber</h3>
+<figure class="shot"><img src="img/f-uber.jpg" alt="Uber：長途行程三選一、加成分級" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>Uber：長途行程三選一、加成分級</figcaption></figure>
+<ul>
+  <li>派單卡片用手機本機的文字辨識讀，信心不夠就當沒讀到；寵物、預約單不接。</li>
+  <li>XL 要有「長途行程」或飯店上車才接；車種讀不到就不接。</li>
+  <li><b>長途行程三選一</b>：優先接、只接、拒接（也可都不選）。</li>
+  <li><b>加成分級</b>：例如「+400 且 10 分內」「+900 不管多遠」。</li>
+  <li>載客中可以只留你勾的車種，空車再全部開回來。</li>
+</ul>
+
+<h3>Bolt</h3>
+<ul>
+  <li>有「過路費」標籤就接；不接時按「拒絕」。</li>
+  <li>載客中的「接受下一個行程」照同樣條件判斷。</li>
+</ul>
+
+<h3>LINE GO</h3>
+<ul>
+  <li>「高單價」標籤、加成（%）、極近（公尺）都可以勾；不接時按「略過此單」。</li>
+</ul>
+
+<h3>55688</h3>
+<ul>
+  <li>里程、高里程、「長趟」標籤、無縫單都可以勾。</li>
+  <li>派單只出現在通知時，App 會把 55688 叫到前面來看。</li>
+  <li>預約單監控與自動登記，見<a href="#reserve">預約單</a>。</li>
+</ul>
+
+<h3>大都會（55178）</h3>
+<figure class="shot"><img src="img/f-metro.jpg" alt="178：里程或預估金額、微搬家加收 250 也接" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>178：里程或預估金額、微搬家加收 250 也接</figcaption></figure>
+<ul>
+  <li><b>里程或跳錶預估金額</b>：在「里程判斷」裡設，里程或預估金額達到一個就接；金額高到你設的數字，連到客人時間都不看。</li>
+  <li><b>微搬家</b>：加收 500 元以上直接接，不看到客人和里程；可以另外打開「加收 250 也接」。</li>
+  <li>「鑽派」卡片會選不小於到客人時間的分鐘按鈕。</li>
+</ul>
+
+<h3>呼叫小黃</h3>
+<figure class="shot"><img src="img/f-calltaxi.jpg" alt="呼叫小黃的接單條件" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>呼叫小黃的接單條件</figcaption></figure>
+<ul>
+  <li>自動應徵：行程夠遠就按「應徵」，選不小於實際到客人時間的分鐘，再按「跳錶」。</li>
+  <li>「乘客已選擇其他司機」會自動按確定，並切回空車。</li>
+</ul>
+
+<h2 id="reserve">預約單</h2>
+<figure class="shot"><img src="img/f-reserve.jpg" alt="平台分頁最後的「預約單」" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>平台分頁最後的「預約單」</figcaption></figure>
+<p>設定頁平台分頁最後有「預約單」，55688 和呼叫小黃的預約設定都在這裡。</p>
+<ul>
+  <li><b>55688 預約監控</b>：照你設的時段、金額、上車地區定時看預約清單。可以只通知，也可以自動滑「登記」，每張只滑一次；跟已登記的時間太近就不滑。</li>
+  <li>App 停止中也能監控；要停止中也自動登記，要另外打開開關。按過緊急停止就不登記。</li>
+  <li>首頁會顯示「55688預約監控中，會自動登記，N 秒後檢查，已應徵 N 筆」，點一下看已應徵的清單。</li>
+  <li><b>呼叫小黃預約單</b>：時段內、行程夠遠才自動應徵。</li>
+</ul>
+<figure class="shot wide"><img src="img/f-reserve-home.jpg" alt="首頁的預約監控那一行" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>首頁的預約監控那一行</figcaption></figure>
+
+<h2 id="area">指定行政區與下車點黑名單</h2>
+<figure class="shot"><img src="img/f-district.jpg" alt="按雷達圖示，勾要直接接的行政區" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>按雷達圖示，勾要直接接的行政區</figcaption></figure>
+<ul>
+  <li><b>指定行政區直接接</b>：按首頁標題旁的雷達圖示，勾台北市、新北市、桃園市的行政區。下車地址在勾的區，其他條件都不看直接接（55688、178、呼叫小黃）。</li>
+  <li><b>下車點黑名單</b>：填不想去的區，下車在那裡就放棄；行程夠長時不算。勾了的指定行政區比黑名單優先。</li>
+</ul>
+
+<h2 id="profiles">設定組</h2>
+<figure class="shot wide"><img src="img/f-profiles.jpg" alt="設定組：左邊切換，右邊帶入和存檔" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>設定組：左邊切換，右邊帶入和存檔</figcaption></figure>
+<ul>
+  <li>五組：尖峰、離峰、加成、抓機、自訂，每組有自己的平台條件。</li>
+  <li><b>切換</b>：左邊下拉選一組，馬上換過去。</li>
+  <li><b>帶入</b>：右邊選另一組，只把那組的設定帶過來，目前還是原本那組；按「存檔」才存進目前這組。</li>
+</ul>
+
+<h2 id="home">首頁</h2>
+<figure class="shot"><img src="img/f-home.jpg" alt="運作中的首頁" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>運作中的首頁</figcaption></figure>
+<ul>
+  <li><b>開始</b>：開始運作，順便把亮燈的平台上線。<b>結束</b>：先把亮燈平台全部下線，再停止。</li>
+  <li>六個平台燈號，點一下就開關該平台。</li>
+  <li><b>接單里程滑桿</b>：臨時改 55688、178、呼叫小黃的里程（6～50 公里）。往上拉時到客人時間跟著放寬，每多 2.5 公里多 1 分，最多多 20 分。換設定組或按結束就回到設定值。</li>
+  <li>最後判斷：最近一張即時派單是接、不接或不確定，和原因。</li>
+  <li>統計：過去 12 小時每個平台派了幾張、接了幾張，派得多的排前面；點「已接」看接單當下的截圖。</li>
+</ul>
+<figure class="shot wide"><img src="img/f-slider-relax.jpg" alt="里程滑桿往上拉，到客人時間跟著放寬" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>里程滑桿往上拉，到客人時間跟著放寬</figcaption></figure>
+
+<h2 id="trip">接單後、載客中、空車</h2>
+<figure class="shot"><img src="img/f-trip.jpg" alt="載客中的首頁" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>載客中的首頁</figcaption></figure>
+<ul>
+  <li>接到單後，其他平台不再接單，派單通知也會收起來。</li>
+  <li><b>接單後等客人上車</b>（可開）：開著時繼續看 Uber，客人上車按「客人已上車」；關掉時 Uber 跟其他平台一起處理。</li>
+  <li><b>載客中自動切換平台</b>（可開）：其他平台下線、Uber 減少車種、55688 只接預約、178 關機、Bolt 休息；回到空車全部恢復。</li>
+  <li>自己接的單按「接到任務」，送完按「任務結束」。Uber 行程結束會自動回空車。</li>
+  <li>載客中超過 2 小時會提醒你。</li>
+</ul>
+
+<h2 id="auto">自動化小幫手</h2>
+<figure class="shot"><img src="img/f-general.jpg" alt="通用設定：載客中切換、自動導航、語音" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>通用設定：載客中切換、自動導航、語音</figcaption></figure>
+<ul>
+  <li><b>接單後自動導航</b>：在平台裡按導航（LINE GO、呼叫小黃還不會）。</li>
+  <li><b>回 Google 地圖</b>：放棄單、下線完成、任務結束後自動回地圖。</li>
+  <li><b>語音</b>：唸出接單、放棄的平台和原因，也可以連不確定的單一起唸。</li>
+  <li><b>接單音效</b>：接到單時把音量暫時調大，響完還原。</li>
+  <li>自動關掉平台的教學頁、「承接失敗」等干擾視窗。</li>
+</ul>
+
+<h2 id="safety">安全機制與緊急停止</h2>
+<h3>緊急停止（任何時候都最優先）</h3>
+<figure class="shot"><img src="img/f-stop.jpg" alt="紅色浮動強制停止鈕和浮動暫停按鈕" loading="lazy" onerror="this.closest('figure').hidden=true"><figcaption>紅色浮動強制停止鈕和浮動暫停按鈕</figcaption></figure>
+<ul>
+  <li>常駐通知上的停止按鈕</li>
+  <li>快速設定磚（下拉通知列那一排）</li>
+  <li>畫面上可拖曳的紅色<b>浮動強制停止鈕</b></li>
+</ul>
+<p>停止後所有自動動作立刻中斷；重開機也維持停止，只能在 App 裡按「開始」。另外有<b>浮動暫停按鈕</b>，點一下暫停、再點繼續。</p>
+
+<h3>防誤接</h3>
+<ul>
+  <li>每次點擊前先核對畫面上的文字，認不出按鈕就不按。</li>
+  <li>同一張單只點一次；點完確認是否真的接到。</li>
+  <li>剛接單時其他平台先不接，避免同時接兩張。</li>
+  <li>「只判斷、不點擊」測試模式：只判斷、只記錄，不按任何東西。</li>
+  <li>每個判斷、點擊、狀態切換都寫日誌，出問題可以回頭查。</li>
+</ul>
+
+<h2 id="privacy">隱私與連網</h2>
+<ul>
+  <li>畫面文字、截圖、日誌都只存在你的手機上，不會上傳。</li>
+  <li>連網只有：Google 路線查詢里程（送上下車地址；呼叫小黃要應徵時另取一次目前位置），以及朋友版的檢查更新。</li>
+  <li>位置只在要應徵時取一次，不持續追蹤、不存檔。</li>
+</ul>
+
+<h2 id="need">使用需求與限制</h2>
+<table>
+  <tr><th>項目</th><th>說明</th></tr>
+  <tr><td>手機</td><td>Android；以 Samsung Galaxy S23 系列開發與測試。</td></tr>
+  <tr><td>權限</td><td>無障礙服務、通知存取、通知、懸浮視窗、位置（可選）；建議關閉電池最佳化。</td></tr>
+  <tr><td>非三星手機</td><td>沒有「地圖小視窗」，請一定要<a href="api-key.html">填自己的 Google 金鑰</a>，不然計程車平台查不到里程、不會接。</td></tr>
+  <tr><td>朋友版</td><td>需要授權碼（綁這支手機）；設定頁會顯示授權還剩幾天。不內建 Google 金鑰。</td></tr>
+  <tr><td>平台改版</td><td>平台 App 改版可能讓辨識失效，這時 App 會判斷不確定、不接，需要更新 App。</td></tr>
+</table>
+
+<div class="warn"><strong>使用前請注意</strong>各叫車平台的條款可能不允許自動接單，使用與否請自行評估風險。</div>
+</main>
+
+<footer class="site">跑車高手 · 個人使用輔助工具</footer>
+<script src="assets/site.js"></script>
+</body>
+</html>

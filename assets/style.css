@@ -71,3 +71,4 @@ figure.shot{margin:1rem auto;max-width:340px;text-align:center}
 figure.shot img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}
 figure.shot.wide{max-width:420px}
 figure.shot figcaption{color:var(--muted);font-size:.85rem;margin-top:.4rem}
+figure[hidden]{display:none}
