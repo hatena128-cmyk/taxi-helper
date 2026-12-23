@@ -12,7 +12,6 @@
   <a class="brand" href="index.html">跑車高手</a>
   <nav>
     <a href="index.html">首頁</a>
-    <a href="features.html">功能介紹</a>
     <a href="guide.html">使用說明</a>
     <a href="api-key.html" class="active">申請 Google 金鑰</a>
     <a href="download.html">下載</a>
@@ -21,7 +20,7 @@
 
 <main>
 <h1>申請自己的 Google 路線金鑰</h1>
-<p class="lead">給「跑車高手」使用者。填了自己的金鑰，App 查計程車單的上車到下車里程只要約 0.6 秒，比開地圖小視窗（約 3 秒）<b>每張單快 2～3 秒</b>，搶單更有利，也不用每次跳出地圖小視窗。</p>
+<p class="lead">給「跑車高手」使用者。App 沒有內建金鑰，要自己申請一組填進去。填了自己的金鑰，App 查計程車單的上車到下車里程只要約 0.6 秒，比開地圖小視窗（約 3 秒）<b>每張單快 2～3 秒</b>，搶單更有利，也不用每次跳出地圖小視窗。</p>
 
 <div class="note"><strong>這一步可以不做</strong>
 不填金鑰，App 照樣能用：查里程會改開 Google 地圖小視窗（約 2 到 3 秒）。地圖小視窗是三星手機的功能；<b>不是三星手機的話，建議一定要填金鑰</b>，不然計程車平台的單查不到里程，App 會判斷「不確定」而不接。</div>
@@ -86,7 +85,7 @@
     <div class="warn"><strong>只會提醒，不會自動停用</strong>預算到了 Google 只寄信通知，不會幫你擋。收到信就去看一下用量；要馬上停可以到「憑證」把金鑰刪掉。</div></li>
 
   <li><strong>設每日上限（升級付費後再做）</strong>
-    <span class="path">API 和服務</span> → 已啟用的 <span class="path">Routes API</span> → <span class="path">配額與系統限制（Quotas &amp; System Limits）</span>，把每天的請求數上限調成 300 左右。試用期間這個值通常不能改，沒關係：App 自己每天最多只查 250 次，超過就改開地圖。</li>
+    <span class="path">API 和服務</span> → 已啟用的 <span class="path">Routes API</span> → <span class="path">配額與系統限制（Quotas &amp; System Limits）</span>，把每天的請求數上限調成 300 左右。試用期間這個值通常不能改，沒關係：App 自己每月最多只查 10,000 次（Google 的免費額度），超過就改開地圖。</li>
 
   <li><strong>複製金鑰</strong>
     回到<span class="path">憑證</span>，在金鑰那一列按<span class="path">顯示金鑰</span>並複製。用 LINE 傳給自己手機時，<b>只傳給自己</b>，不要傳到群組。</li>
@@ -95,32 +94,32 @@
 <h2 id="app">填進 App</h2>
 <ol class="steps">
   <li><strong>打開設定</strong>打開「跑車高手」，按右上角齒輪進設定。</li>
-  <li><strong>貼上金鑰</strong>往下找到<span class="path">自己的 Google 路線金鑰（進階，可不填）</span>，貼上金鑰。看到「已更改，按返回就會儲存」後按返回鍵，就存好了。金鑰只存在這支手機。</li>
-  <li><strong>打開開關</strong>同一區的<span class="path">查里程先用 Google API</span>要打開。說明文字會從「沒有金鑰，一律開地圖」變成「先用 Google 查開車里程」。</li>
-  <li><strong>（可選）呼叫小黃到客人時間</strong>如果有跑呼叫小黃，可以再打開<span class="path">呼叫小黃到客人時間也用 Google API</span>，並允許位置權限。App 只在要應徵時取一次位置，不追蹤、不存檔。</li>
-  <li><strong>確認有在用</strong>跑過幾張計程車平台的單後，回設定看<span class="path">今天已用 N 次</span>有沒有增加。沒有增加，請看<a href="#trouble">常見問題</a>。</li>
+  <li><strong>貼上金鑰</strong>進<span class="path">通用設定</span>，找到<span class="path">Google 路線金鑰</span>，貼上金鑰後儲存。金鑰只存在這支手機，之後平常只顯示最後 4 碼，要看全部按「修改」。</li>
+  <li><strong>打開開關</strong>同一區的<span class="path">查里程先用 Google API</span>要打開。</li>
+  <li><strong>允許位置（建議）</strong>跑呼叫小黃時，App 會在應徵前取一次目前位置問 Google 幾分鐘到客人，請允許位置權限。不追蹤、不存檔。</li>
+  <li><strong>確認有在用</strong>跑過幾張計程車平台的單後，回設定看 Google 查詢的使用次數有沒有增加。沒有增加，請看<a href="#trouble">常見問題</a>。</li>
 </ol>
 
 <h2 id="cost">費用說明</h2>
 <table>
   <tr><th>項目</th><th>說明</th></tr>
   <tr><td>每月免費額度</td><td>App 用的是 Routes API 的「Compute Routes Essentials」，<b>每月前 10,000 次免費</b>。</td></tr>
-  <tr><td>App 最多用多少</td><td>App 每天最多查 250 次，一個月最多約 7,750 次，<b>低於免費額度</b>。實際上只有 55178、55688、呼叫小黃的單會查，用量通常遠低於上限。</td></tr>
+  <tr><td>App 最多用多少</td><td>App 每月最多查 10,000 次，<b>剛好是免費額度</b>，超過就自動改開地圖，不會多收錢。實際上只有 55178、55688、呼叫小黃的單會查，用量通常遠低於上限。</td></tr>
   <tr><td>超過會怎樣</td><td>超過免費額度才會按次計費，價格以 <a href="https://developers.google.com/maps/billing-and-pricing/pricing" target="_blank" rel="noopener">Google 官方價目表</a>為準。</td></tr>
-  <tr><td>保險</td><td>第 7 步的預算提醒＋第 8 步的每日上限。</td></tr>
+  <tr><td>保險</td><td>第 7 步的預算提醒＋第 8 步的每日上限，再加上 App 自己的每月上限。</td></tr>
 </table>
 <p style="color:var(--muted);font-size:.9rem">免費額度資料來源：<a href="https://developers.google.com/maps/billing-and-pricing/pricing-categories" target="_blank" rel="noopener">Google Maps Platform 計價類別</a>（2026 年 12 月查閱）。</p>
 
 <h2 id="trouble">常見問題</h2>
-<h3>「今天已用」一直是 0</h3>
+<h3>Google 查詢次數一直沒增加</h3>
 <ul>
   <li>確認<span class="path">查里程先用 Google API</span>開關有開。</li>
   <li>剛設定完限制要等最多 5 分鐘。</li>
   <li>確認 Routes API 有啟用、專案有綁帳單。</li>
-  <li>確認金鑰限制裡的套件名稱是 <code>com.taxiauto.driver</code>，SHA-1 沒貼錯。以前照舊說明填了 <code>com.taxiauto.driver.friend</code>（結尾有 <code>.friend</code>）的，換成新版後要到金鑰限制裡把套件名稱改掉。</li>
+  <li>確認金鑰限制裡的套件名稱是 <code>com.taxiauto.driver</code>（結尾<b>沒有</b> <code>.friend</code>；舊版朋友版設的要改掉），SHA-1 沒貼錯。</li>
 </ul>
 <h3>查失敗會不會漏單？</h3>
-<p>不會因此誤接。Google 查詢失敗、逾時、地址對不準、或超過每日 250 次時，App 會自動改開地圖小視窗查；都查不到就判斷「不確定」，不接。</p>
+<p>不會因此誤接。Google 查詢失敗、逾時、地址對不準、或超過每月 10,000 次時，App 會自動改開地圖小視窗查；都查不到就判斷「不確定」，不接。</p>
 <h3>換手機要重申請嗎？</h3>
 <p>不用。同一組金鑰在新手機的跑車高手裡再貼一次即可（授權碼則要重發）。</p>
 

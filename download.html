@@ -11,7 +11,6 @@
   <a class="brand" href="index.html">跑車高手</a>
   <nav>
     <a href="index.html">首頁</a>
-    <a href="features.html">功能介紹</a>
     <a href="guide.html">使用說明</a>
     <a href="api-key.html">申請 Google 金鑰</a>
     <a href="download.html" class="active">下載</a>
@@ -40,21 +39,21 @@
 
 <h2 id="install">1. 安裝</h2>
 <ol class="steps">
-  <li><strong>先移除舊版</strong>手機上如果有舊的<span class="path">跑車高手（朋友版）</span>，請先長按圖示 → <span class="path">解除安裝</span>，再安裝新版。新版不會蓋過舊版，不移除會變成兩個 App。舊版的設定不會帶過來，裝置碼也可能會變，變了就要把新的裝置碼傳過去重新拿授權碼（見下面「取得授權碼」）。</li>
   <li><strong>下載</strong>用手機按上面的「下載 APK」，會直接下載 <code>taxi-helper.apk</code>。瀏覽器若提醒「這類檔案可能有害」，按<span class="path">仍要下載</span>。</li>
   <li><strong>允許安裝</strong>下載完點開檔案。第一次會說「基於安全性，手機不允許安裝不明來源的應用程式」，按<span class="path">設定</span> → 打開<span class="path">允許此來源</span>，再按返回。</li>
   <li><strong>安裝</strong>按<span class="path">安裝</span>。如果 Play 安全防護跳出「無法辨識的應用程式」，按<span class="path">更多詳細資料</span> → <span class="path">仍要安裝</span>。</li>
   <li><strong>開啟</strong>裝好後桌面會有<span class="path">跑車高手</span>。</li>
+  <li><strong>以前裝過「跑車高手（朋友版）」？</strong>舊的朋友版是另一個 App，請先移除它再裝這個。裝好後如果裝置碼跟原本不同，把新的裝置碼傳過來重發授權碼。</li>
 </ol>
 
 <h2 id="license">2. 取得授權碼</h2>
-<p>跑車高手要有授權碼才會運作，沒有授權時只會顯示畫面，不會判斷、也不會點任何東西。</p>
+<p>App 要有授權碼才會運作，沒有授權時只會顯示畫面，不會判斷、也不會點任何東西。</p>
 <ol class="steps">
-  <li><strong>複製裝置碼</strong>打開 App → 右上角齒輪進設定 → 最上面<span class="path">授權</span>那一格有<span class="path">這支手機的裝置碼</span>（像 <code>XXXX-XXXX-XXXX</code>），按<span class="path">複製裝置碼</span>。</li>
+  <li><strong>複製裝置碼</strong>打開 App → 右上角齒輪進設定 → 還沒授權時，最上面就是<span class="path">授權</span>那一格，有<span class="path">這支手機的裝置碼</span>（像 <code>XXXX-XXXX-XXXX</code>），按<span class="path">複製裝置碼</span>。</li>
   <li><strong>傳給發授權碼的人</strong>把裝置碼用 LINE 傳給給你這個網址的人。</li>
   <li><strong>貼上授權碼</strong>收到一長串授權碼後，貼到<span class="path">貼上授權碼</span>欄位，按<span class="path">儲存授權碼</span>。顯示「有效，到 某年某月某日」就完成了。</li>
 </ol>
-<div class="note"><strong>授權碼綁這支手機</strong>授權有使用期限，設定頁會顯示還剩幾天。換手機或手機重設（裝置碼會變）時，要把新的裝置碼傳過去換一組。</div>
+<div class="note"><strong>授權碼綁這支手機</strong>授權碼<b>不限時間</b>，貼上一次就能一直用。只有換手機或手機重設（裝置碼會變）時，才要重新申請。</div>
 
 <h2 id="perm">3. 開啟權限</h2>
 <p>回到 App 首頁，上面會出現「有權限需要處理」，點進去照著開。下面是每一項的用途：</p>
@@ -75,17 +74,17 @@
 <h2 id="first">4. 第一次使用</h2>
 <ol class="steps">
   <li><strong>先確認叫車 App</strong>你要跑的平台司機端 App 都已經登入好。</li>
-  <li><strong>先用測試模式</strong>設定頁打開<span class="path">只判斷、不點擊（測試用）</span>：App 只判斷、只唸結果，不會按任何東西。跑一陣子確認判斷合你的意，再關掉這個開關。</li>
-  <li><strong>設好接單條件</strong>設定頁上方點平台按鈕，逐一檢查每個平台的門檻（到客人幾分鐘內、行程幾公里以上等）。Uber 記得在<span class="path">我的 Uber 有的車種</span>勾你真的有的車種。</li>
+  <li><strong>先用測試模式</strong>設定頁 →<span class="path">通用設定</span> → 打開<span class="path">只判斷、不點擊</span>：App 只判斷、只唸結果，不會按任何東西。跑一陣子確認判斷合你的意，再關掉這個開關。</li>
+  <li><strong>設好接單條件</strong>設定頁的平台按鈕點一個平台，就只顯示那個平台的條件（距離客人幾分內、上下車幾公里以上、長途標籤等），用勾選和滑桿調整。Uber 記得在 Uber 的設定裡勾你真的有的車種。</li>
   <li><strong>首頁開平台</strong>首頁平台燈號點亮你要讓 App 處理的平台，按<span class="path">開始</span>。</li>
-  <li><strong>記住緊急停止</strong>任何時候都可以：通知上的停止、快速設定磚，或紅色浮動強制停止鈕。</li>
+  <li><strong>記住怎麼停</strong>畫面上有可拖曳的<b>浮動暫停鈕</b>，點一下暫停、再點繼續；要完全停止，用通知列上的「停止」、快速設定磚，或打開紅色浮動停止鈕。</li>
 </ol>
 <div class="note"><strong>不是三星手機？</strong>計程車平台（55688、大都會、呼叫小黃）要查行程里程，非三星手機請一定要<a href="api-key.html">申請自己的 Google 金鑰</a>，不然這些平台的單一律不接。三星手機可以不申請。</div>
 <div class="warn"><strong>使用前請注意</strong>各叫車平台的條款可能不允許自動接單，有被停權的風險，使用與否請自行評估。</div>
 
 <h2 id="update">5. 更新與換手機</h2>
 <ul>
-  <li><b>更新</b>：設定最上面按<span class="path">檢查更新</span>，有新版就按<span class="path">下載並安裝</span>，在系統畫面按安裝（第一次要允許這個 App 安裝 App）。也可以回這頁重新下載，直接蓋過去安裝，設定和授權都會保留。</li>
+  <li><b>更新</b>：設定頁授權那一格按<span class="path">檢查更新</span>，有新版就按<span class="path">下載並安裝</span>，在系統畫面按安裝（第一次要允許這個 App 安裝 App）。也可以回這頁重新下載，直接蓋過去安裝，設定和授權都會保留。</li>
   <li><b>換手機</b>：新手機的裝置碼會不一樣，把新的裝置碼傳過來換一組授權碼即可。</li>
 </ul>
 
@@ -95,7 +94,7 @@
 <h3>重開機後沒反應</h3>
 <p>重開機後要打開 App 再按一次<span class="path">開始</span>。</p>
 <h3>都不接單</h3>
-<p>依序檢查：授權有沒有貼好、有沒有過期（設定頁顯示「授權剩 N 天」）、首頁是不是「已停止」或「暫停中」、是不是卡在「載客中」、平台燈號有沒有亮、「只判斷、不點擊」是不是還開著。</p>
+<p>依序檢查：授權碼有沒有貼好（沒授權時設定頁最上面會顯示授權框）、首頁是不是「已停止」或「暫停中」、是不是卡在「載客中」、平台燈號有沒有亮、「只判斷、不點擊」是不是還開著。</p>
 <h3>安裝新版時說「套件與現有套件衝突」</h3>
 <p>請只從這個網頁或 App 內更新下載，不要裝別人轉傳的版本。</p>
 </main>
