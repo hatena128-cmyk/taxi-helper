@@ -1,8 +1,8 @@
-/* 跑車高手 網站共用樣式：所有頁面共用這一份 */
+/* 熊熊跑車 網站共用樣式（可愛風）：所有頁面共用這一份 */
 :root{
-  --bg:#0f1720; --panel:#16212d; --line:#263646; --text:#e6edf3; --muted:#9fb0c0;
-  --accent:#3dd6c4; --warn:#ffb347; --danger:#ff6b6b; --ok:#34d186;
-  --radius:12px; --max:860px;
+  --bg:#FFF8EC; --panel:#FFFFFF; --line:#F0DDC2; --text:#4A3728; --muted:#8C7563;
+  --accent:#E0822A; --accent2:#FFE3A8; --warn:#F5A524; --danger:#EF6B6B; --ok:#3DB98A;
+  --radius:20px; --max:860px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -11,17 +11,17 @@ body{margin:0;background:var(--bg);color:var(--text);
   line-height:1.75;font-size:17px}
 a{color:var(--accent)}
 code,.mono{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.92em;
-  background:#0b121a;border:1px solid var(--line);border-radius:6px;padding:.1em .4em;word-break:break-all}
+  background:#FFF1DA;border:1px solid var(--line);border-radius:6px;padding:.1em .4em;word-break:break-all}
 
 /* 頁首與導覽：新增頁面時，在每頁的 <nav> 加一個 <a> 即可 */
-header.site{position:sticky;top:0;z-index:10;background:rgba(15,23,32,.95);
+header.site{position:sticky;top:0;z-index:10;background:rgba(255,248,236,.95);
   border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
 header.site .wrap{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.6rem 1rem;max-width:var(--max);margin:0 auto}
 header.site .brand{font-weight:700;color:var(--text);text-decoration:none;font-size:1.1rem}
 header.site nav{display:flex;gap:.25rem;flex-wrap:wrap}
 header.site nav a{color:var(--muted);text-decoration:none;padding:.3rem .7rem;border-radius:8px;font-size:.95rem}
 header.site nav a:hover{color:var(--text);background:var(--panel)}
-header.site nav a.active{color:var(--bg);background:var(--accent)}
+header.site nav a.active{color:#fff;background:var(--accent)}
 
 main{max-width:var(--max);margin:0 auto;padding:1.5rem 1rem 4rem}
 h1{font-size:1.9rem;line-height:1.3;margin:.5rem 0 .25rem}
@@ -46,7 +46,7 @@ h3{font-size:1.1rem;margin:1.5rem 0 .5rem}
 ol.steps{counter-reset:s;list-style:none;padding:0}
 ol.steps>li{counter-increment:s;position:relative;padding:0 0 1.2rem 3rem;margin:0}
 ol.steps>li::before{content:counter(s);position:absolute;left:0;top:0;width:2rem;height:2rem;border-radius:50%;
-  background:var(--accent);color:var(--bg);font-weight:700;display:flex;align-items:center;justify-content:center}
+  background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
 ol.steps>li::after{content:"";position:absolute;left:calc(1rem - 1px);top:2.2rem;bottom:.2rem;border-left:2px solid var(--line)}
 ol.steps>li:last-child::after{display:none}
 ol.steps>li>strong:first-child{display:block;font-size:1.05rem}
@@ -78,3 +78,28 @@ figure.shot figcaption{color:var(--muted);font-size:.85rem;margin-top:.4rem}
 .pro .ico{font-size:1.6rem;line-height:1.2}
 .pro b{color:var(--accent);display:block;margin-bottom:.15rem}
 .pro p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.6}
+
+/* ---- 可愛風 ---- */
+body{background:var(--bg) radial-gradient(circle at 10% 0%,#FFE9C4 0,transparent 40%) no-repeat;}
+header.site .brand{display:flex;align-items:center;gap:.5rem;color:var(--text);font-size:1.2rem}
+header.site .brand img{width:34px;height:34px;border-radius:50%;box-shadow:0 2px 6px #c9853a33}
+header.site nav a{border-radius:999px}
+h1,h2,h3{color:#5A3A22}
+h2{border-top:2px dashed var(--line)}
+h2::before{content:"🐾 ";font-size:.9em}
+.card,.pro,.note,.warn,.danger,.tip{box-shadow:0 3px 0 #F0DDC2}
+.card,.pro{border-width:2px}
+.grid a.card:hover{transform:translateY(-2px);transition:.15s}
+.pro b,.grid .card h3{color:var(--accent)}
+.note,.warn,.danger,.tip{border-left-width:6px}
+.tip{background:#EFFAF4} .note{background:#FFF6E6} .warn{background:#FFF4E0} .danger{background:#FFEDED}
+.copy{border-radius:999px}
+figure.shot img{border-radius:22px;border:3px solid #fff;box-shadow:0 4px 14px #b0805033}
+.hero{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin:.5rem 0 1rem}
+.hero img{width:110px;height:110px;border-radius:50%;box-shadow:0 6px 18px #d08a3a44}
+.hero h1{margin:0;font-size:2.2rem}
+.btn-dl{border-radius:999px!important;box-shadow:0 4px 0 #b9661c}
+footer.site{border-top:2px dashed var(--line)}
+th{background:#FFF1DA}
+.hero:has(.hero-art){flex-direction:column;text-align:center;justify-content:center}
+.hero img.hero-art{width:220px;height:auto;border-radius:22px;box-shadow:0 6px 18px #b0805033}

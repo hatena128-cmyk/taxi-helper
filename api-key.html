@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>申請 Google 路線金鑰｜跑車高手</title>
-<meta name="description" content="跑車高手申請自己的 Google Routes API 金鑰、限制金鑰、設預算提醒與填入 App 的步驟。">
+<title>申請 Google 路線金鑰｜熊熊跑車</title>
+<link rel="icon" href="img/brand/logo.png">
+<meta name="description" content="熊熊跑車申請自己的 Google Routes API 金鑰、限制金鑰、設預算提醒與填入 App 的步驟。">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="index.html">跑車高手</a>
+  <a class="brand" href="index.html"><img src="img/brand/logo.png" alt="">熊熊跑車</a>
   <nav>
     <a href="index.html">首頁</a>
     <a href="features.html">功能介紹</a>
@@ -21,10 +22,10 @@
 
 <main>
 <h1>申請自己的 Google 路線金鑰</h1>
-<p class="lead">給「跑車高手」使用者。App 沒有內建金鑰，要自己申請一組填進去。填了自己的金鑰，App 查計程車單的上車到下車里程只要約 0.6 秒，比開地圖小視窗（約 3 秒）<b>每張單快 2～3 秒</b>，搶單更有利，也不用每次跳出地圖小視窗。</p>
+<p class="lead">給「熊熊跑車」使用者。App 沒有內建金鑰，要自己申請一組填進去。填了自己的金鑰，App 查計程車單的上車到下車里程只要約 0.6 秒，比開地圖小視窗（約 3 秒）<b>每張單快 2～3 秒</b>，搶單更有利，也不用每次跳出地圖小視窗。</p>
 
 <div class="tip" style="font-size:1.05rem"><strong>💰 免費，不用付錢</strong>
-這只是 Google 的「查開車距離」功能，<b>跑車高手不收任何費用</b>。Google 每個月送 <b>10,000 次免費查詢</b>，App 自己每月最多只查 10,000 次，用完就自動改開地圖小視窗查，所以<b>正常使用不會被收錢</b>。<br>
+這只是 Google 的「查開車距離」功能，<b>熊熊跑車不收任何費用</b>。Google 每個月送 <b>10,000 次免費查詢</b>，App 自己每月最多只查 10,000 次，用完就自動改開地圖小視窗查，所以<b>正常使用不會被收錢</b>。<br>
 1 萬次有多少？平均每天可以查約 330 次。實際跑車只有計程車平台的單才會查，每天全職跑一個月，通常也只用掉幾百次，<b>基本上用不完</b>。<br>
 申請時 Google 會要你綁一張信用卡，這是 Google 地圖服務的規定（確認是真人、防止濫用），不是要扣款；只有超過免費次數才會計費，而 App 不會超過。</div>
 
@@ -46,7 +47,7 @@
   <li>一個 Google 帳號（Gmail 就可以）。</li>
   <li>一張信用卡：Google 規定要先綁帳單才能用地圖服務，只是驗證用。正常使用在免費額度內，<b>不會扣錢</b>（見<a href="#cost">費用說明</a>）。</li>
   <li>建議用<b>電腦</b>操作，Google Cloud 網頁在手機上很難點。</li>
-  <li>下面這兩個值等一下會用到（跑車高手專用，可以直接複製）：</li>
+  <li>下面這兩個值等一下會用到（熊熊跑車專用，可以直接複製）：</li>
 </ul>
 <div class="card kv">
   <span class="k">套件名稱</span>
@@ -54,7 +55,7 @@
   <span class="k">SHA-1 憑證指紋</span>
   <span><code>28:90:95:91:4B:AA:8A:B6:C0:AC:F5:4A:BE:E4:5F:28:FA:7A:FE:50</code><button class="copy" data-copy="28:90:95:91:4B:AA:8A:B6:C0:AC:F5:4A:BE:E4:5F:28:FA:7A:FE:50">複製</button></span>
 </div>
-<p style="color:var(--muted);font-size:.9rem">這兩個值是公開資訊，不是密碼，只用來讓金鑰「只給跑車高手用」。</p>
+<p style="color:var(--muted);font-size:.9rem">這兩個值是公開資訊，不是密碼，只用來讓金鑰「只給熊熊跑車用」。</p>
 
 <h2 id="steps">申請步驟</h2>
 <p style="color:var(--muted);font-size:.95rem">Google Cloud 的畫面偶爾會改版，按鈕位置可能略有不同。括號裡是英文介面的名稱。</p>
@@ -89,7 +90,7 @@
       <li><b>API 限制（API restrictions）</b>：選 <span class="path">限制金鑰（Restrict key）</span>，下拉只勾 <span class="path">Routes API</span>。</li>
     </ul>
     按<span class="path">儲存</span>。設定生效最多要等 5 分鐘。
-    <div class="note"><strong>為什麼要限制</strong>限制後，就算金鑰不小心外流，別人也只能在「跑車高手」裡查路線，不能拿去做別的事花你的錢。</div></li>
+    <div class="note"><strong>為什麼要限制</strong>限制後，就算金鑰不小心外流，別人也只能在「熊熊跑車」裡查路線，不能拿去做別的事花你的錢。</div></li>
 
   <li><strong>設預算提醒（建議）</strong>
     <span class="path">帳單</span> → <span class="path">預算與快訊（Budgets &amp; alerts）</span> → <span class="path">建立預算</span>。範圍選剛才的專案，金額填很小的數字（例如 1 美元或 30 元台幣），提醒門檻保留 50%、90%、100%。
@@ -104,7 +105,7 @@
 
 <h2 id="app">填進 App</h2>
 <ol class="steps">
-  <li><strong>打開設定</strong>打開「跑車高手」，按右上角齒輪進設定。</li>
+  <li><strong>打開設定</strong>打開「熊熊跑車」，按右上角齒輪進設定。</li>
   <li><strong>貼上金鑰</strong>進<span class="path">通用設定</span>，找到<span class="path">Google 路線金鑰</span>，貼上金鑰後儲存。金鑰只存在這支手機，之後平常只顯示最後 4 碼，要看全部按「修改」。</li>
   <li><strong>打開開關</strong>同一區的<span class="path">查里程先用 Google API</span>要打開。</li>
   <li><strong>允許位置（建議）</strong>跑呼叫小黃時，App 會在應徵前取一次目前位置問 Google 幾分鐘到客人，請允許位置權限。不追蹤、不存檔。</li>
@@ -133,14 +134,14 @@
 <h3>查失敗會不會漏單？</h3>
 <p>不會因此誤接。Google 查詢失敗、逾時、地址對不準、或超過每月 10,000 次時，App 會自動改開地圖小視窗查；都查不到就判斷「不確定」，不接。</p>
 <h3>換手機要重申請嗎？</h3>
-<p>不用。同一組金鑰在新手機的跑車高手裡再貼一次即可（授權碼則要重發）。</p>
+<p>不用。同一組金鑰在新手機的熊熊跑車裡再貼一次即可（授權碼則要重發）。</p>
 
 <h2 id="safe">金鑰安全</h2>
 <div class="danger"><strong>金鑰就像信用卡號</strong>
 不要貼到群組、網頁或截圖給別人。懷疑外流時：到<span class="path">憑證</span>把那支金鑰刪掉（或按「重新產生金鑰」），再把新的貼進 App。</div>
 </main>
 
-<footer class="site">跑車高手 · 個人使用輔助工具 · 本頁不含任何真實金鑰</footer>
+<footer class="site">熊熊跑車 · 個人使用輔助工具 · 本頁不含任何真實金鑰</footer>
 <script src="assets/site.js"></script>
 </body>
 </html>
