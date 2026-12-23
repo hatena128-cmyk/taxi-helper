@@ -12,6 +12,7 @@
   <a class="brand" href="index.html">跑車高手</a>
   <nav>
     <a href="index.html">首頁</a>
+    <a href="features.html">功能介紹</a>
     <a href="guide.html">使用說明</a>
     <a href="api-key.html" class="active">申請 Google 金鑰</a>
     <a href="download.html">下載</a>
@@ -62,18 +63,23 @@
     到 <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">console.cloud.google.com</a>，用你的 Google 帳號登入。第一次進去會要你選國家（台灣）並同意服務條款。</li>
 
   <li><strong>建立專案</strong>
-    點左上角的專案選單 → <span class="path">新增專案（New Project）</span>。名稱隨意，例如 <code>paoche-routes</code>，按<span class="path">建立</span>。建好後確認左上角已經切到這個專案。</li>
+    點左上角的專案選單 → <span class="path">新增專案（New Project）</span>。名稱隨意，例如 <code>paoche-routes</code>，按<span class="path">建立</span>。建好後確認左上角已經切到這個專案。
+    <figure class="shot wide"><img src="img/gcp/project.jpg" alt="點左上角專案名稱，跳出視窗右上角就是「新增專案」" loading="lazy"><figcaption>點左上角專案名稱，跳出視窗右上角就是「新增專案」</figcaption></figure></li>
 
   <li><strong>綁定帳單</strong>
     左側選單 → <span class="path">帳單（Billing）</span> → 依畫面建立帳單帳戶並填信用卡。新帳戶通常會有免費試用金（以 Google 當時的活動為準）。
-    <div class="tip"><strong>試用期不會自動扣款</strong>試用期結束時，除非你自己按「升級為付費帳戶」，否則不會開始收費；但沒升級的話 API 會停用，App 會自動改回開地圖小視窗查里程。</div></li>
+    <div class="tip"><strong>試用期不會自動扣款</strong>試用期結束時，除非你自己按「升級為付費帳戶」，否則不會開始收費；但沒升級的話 API 會停用，App 會自動改回開地圖小視窗查里程。</div>
+    <figure class="shot wide"><img src="img/gcp/billing.jpg" alt="新專案還沒有帳單時，按「連結帳單帳戶」" loading="lazy"><figcaption>新專案還沒有帳單時，按「連結帳單帳戶」</figcaption></figure></li>
 
   <li><strong>啟用 Routes API</strong>
     左側選單 → <span class="path">API 和服務（APIs &amp; Services）</span> → <span class="path">程式庫（Library）</span>，搜尋 <code>Routes API</code>，點進去按<span class="path">啟用（Enable）</span>。
+    <figure class="shot wide"><img src="img/gcp/search.jpg" alt="API 程式庫搜尋「Routes API」，點第一個" loading="lazy"><figcaption>API 程式庫搜尋「Routes API」，點第一個</figcaption></figure>
+    <figure class="shot wide"><img src="img/gcp/enable.jpg" alt="按藍色的「啟用」" loading="lazy"><figcaption>按藍色的「啟用」</figcaption></figure>
     <div class="warn"><strong>認清楚名字</strong>要開的是「Routes API」，不是舊的「Directions API」或「Distance Matrix API」。</div></li>
 
   <li><strong>建立 API 金鑰</strong>
-    <span class="path">API 和服務</span> → <span class="path">憑證（Credentials）</span> → 上方<span class="path">＋ 建立憑證（Create credentials）</span> → <span class="path">API 金鑰（API key）</span>。畫面會顯示一串以 <code>AIza</code> 開頭的金鑰，先別關，接著做下一步限制它。</li>
+    <span class="path">API 和服務</span> → <span class="path">憑證（Credentials）</span> → 上方<span class="path">＋ 建立憑證（Create credentials）</span> → <span class="path">API 金鑰（API key）</span>。畫面會顯示一串以 <code>AIza</code> 開頭的金鑰，先別關，接著做下一步限制它。
+    <figure class="shot wide"><img src="img/gcp/create-key.jpg" alt="「憑證」頁 →「建立憑證」→「API 金鑰」" loading="lazy"><figcaption>「憑證」頁 →「建立憑證」→「API 金鑰」</figcaption></figure></li>
 
   <li><strong>限制金鑰（一定要做）</strong>
     在金鑰旁按<span class="path">編輯（Edit API key）</span>：
