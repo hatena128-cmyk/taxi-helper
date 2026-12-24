@@ -1,7 +1,7 @@
-/* 熊熊跑車 網站共用樣式（可愛風）：所有頁面共用這一份 */
+/* 跑車秘書 網站共用樣式（玫瑰可愛風）：所有頁面共用這一份 */
 :root{
-  --bg:#FFF8EC; --panel:#FFFFFF; --line:#F0DDC2; --text:#4A3728; --muted:#8C7563;
-  --accent:#E0822A; --accent2:#FFE3A8; --warn:#F5A524; --danger:#EF6B6B; --ok:#3DB98A;
+  --bg:#FFF6F7; --panel:#FFFFFF; --line:#F6D3DA; --text:#4A3138; --muted:#8E6E76;
+  --accent:#D9587A; --accent2:#FFD6E0; --warn:#F5A524; --danger:#EF6B6B; --ok:#3DB98A;
   --radius:20px; --max:860px;
 }
 *{box-sizing:border-box}
@@ -11,10 +11,10 @@ body{margin:0;background:var(--bg);color:var(--text);
   line-height:1.75;font-size:17px}
 a{color:var(--accent)}
 code,.mono{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.92em;
-  background:#FFF1DA;border:1px solid var(--line);border-radius:6px;padding:.1em .4em;word-break:break-all}
+  background:#FFEDF1;border:1px solid var(--line);border-radius:6px;padding:.1em .4em;word-break:break-all}
 
 /* 頁首與導覽：新增頁面時，在每頁的 <nav> 加一個 <a> 即可 */
-header.site{position:sticky;top:0;z-index:10;background:rgba(255,248,236,.95);
+header.site{position:sticky;top:0;z-index:10;background:rgba(255,246,247,.95);
   border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
 header.site .wrap{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding:.6rem 1rem;max-width:var(--max);margin:0 auto}
 header.site .brand{font-weight:700;color:var(--text);text-decoration:none;font-size:1.1rem}
@@ -80,26 +80,35 @@ figure.shot figcaption{color:var(--muted);font-size:.85rem;margin-top:.4rem}
 .pro p{margin:0;color:var(--muted);font-size:.93rem;line-height:1.6}
 
 /* ---- 可愛風 ---- */
-body{background:var(--bg) radial-gradient(circle at 10% 0%,#FFE9C4 0,transparent 40%) no-repeat;}
+body{background:var(--bg) radial-gradient(circle at 10% 0%,#FFE1E8 0,transparent 40%) no-repeat;}
 header.site .brand{display:flex;align-items:center;gap:.5rem;color:var(--text);font-size:1.2rem}
-header.site .brand img{width:34px;height:34px;border-radius:50%;box-shadow:0 2px 6px #c9853a33}
+header.site .brand img{width:34px;height:34px;border-radius:50%;box-shadow:0 2px 6px #d9587a33}
 header.site nav a{border-radius:999px}
-h1,h2,h3{color:#5A3A22}
+h1,h2,h3{color:#6A3346}
 h2{border-top:2px dashed var(--line)}
 h2::before{content:"🐾 ";font-size:.9em}
-.card,.pro,.note,.warn,.danger,.tip{box-shadow:0 3px 0 #F0DDC2}
+.card,.pro,.note,.warn,.danger,.tip{box-shadow:0 3px 0 #F6D3DA}
 .card,.pro{border-width:2px}
 .grid a.card:hover{transform:translateY(-2px);transition:.15s}
 .pro b,.grid .card h3{color:var(--accent)}
 .note,.warn,.danger,.tip{border-left-width:6px}
-.tip{background:#EFFAF4} .note{background:#FFF6E6} .warn{background:#FFF4E0} .danger{background:#FFEDED}
+.tip{background:#EFFAF4} .note{background:#FFF0F3} .warn{background:#FFF4E0} .danger{background:#FFEDED}
 .copy{border-radius:999px}
-figure.shot img{border-radius:22px;border:3px solid #fff;box-shadow:0 4px 14px #b0805033}
+figure.shot img{border-radius:22px;border:3px solid #fff;box-shadow:0 4px 14px #d9587a33}
 .hero{display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap;margin:.5rem 0 1rem}
-.hero img{width:110px;height:110px;border-radius:50%;box-shadow:0 6px 18px #d08a3a44}
+.hero img{width:110px;height:110px;border-radius:50%;box-shadow:0 6px 18px #d9587a44}
 .hero h1{margin:0;font-size:2.2rem}
-.btn-dl{border-radius:999px!important;box-shadow:0 4px 0 #b9661c}
+.btn-dl{border-radius:999px!important;box-shadow:0 4px 0 #b23c5c}
 footer.site{border-top:2px dashed var(--line)}
 th{background:#FFF1DA}
 .hero:has(.hero-art){flex-direction:column;text-align:center;justify-content:center}
-.hero img.hero-art{width:220px;height:auto;border-radius:22px;box-shadow:0 6px 18px #b0805033}
+.hero img.hero-art{width:220px;height:auto;border-radius:22px;box-shadow:0 6px 18px #d9587a33}
+.hero img.hero-art{border-radius:50%;width:200px;border:4px solid #fff}
+@font-face{font-family:"Pacifico";src:url(fonts/pacifico.woff2) format("woff2");font-display:swap}
+.brandline{display:flex;align-items:baseline;justify-content:center;gap:.25em;flex-wrap:nowrap;white-space:nowrap;margin:0;line-height:1.2}
+.brandline .b-small{font-size:.45em;color:var(--muted);font-weight:700}
+.brandline .b-main{font-size:1em}
+.brandline .b-name{font-family:"Pacifico",cursive;font-weight:400;color:var(--accent);font-size:.8em;transform:rotate(-6deg);display:inline-block;margin-left:.1em}
+.hero h1.brandline{font-size:2.4rem}
+.brandline.sub{font-size:1.25rem;color:var(--text);font-weight:700;margin-top:-.2rem}
+@media (max-width:360px){.hero h1.brandline{font-size:2rem}}
