@@ -51,7 +51,7 @@ ol.steps>li::after{content:"";position:absolute;left:calc(1rem - 1px);top:2.2rem
 ol.steps>li:last-child::after{display:none}
 ol.steps>li>strong:first-child{display:block;font-size:1.05rem}
 
-.path{color:var(--warn);font-weight:600}
+.path{color:#C0446A;font-weight:600}
 .kv{display:grid;grid-template-columns:max-content 1fr;gap:.3rem 1rem;align-items:center}
 .kv .k{color:var(--muted)}
 .copy{margin-left:.4rem;font-size:.8rem;cursor:pointer;background:transparent;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:.05rem .5rem}
@@ -86,7 +86,7 @@ header.site .brand img{width:34px;height:34px;border-radius:50%;box-shadow:0 2px
 header.site nav a{border-radius:999px}
 h1,h2,h3{color:#6A3346}
 h2{border-top:2px dashed var(--line)}
-h2::before{content:"🐾 ";font-size:.9em}
+h2::before{content:"🌸 ";font-size:.9em}
 .card,.pro,.note,.warn,.danger,.tip{box-shadow:0 3px 0 #F6D3DA}
 .card,.pro{border-width:2px}
 .grid a.card:hover{transform:translateY(-2px);transition:.15s}
@@ -100,7 +100,7 @@ figure.shot img{border-radius:22px;border:3px solid #fff;box-shadow:0 4px 14px #
 .hero h1{margin:0;font-size:2.2rem}
 .btn-dl{border-radius:999px!important;box-shadow:0 4px 0 #b23c5c}
 footer.site{border-top:2px dashed var(--line)}
-th{background:#FFF1DA}
+th{background:#FFEDF1}
 .hero:has(.hero-art){flex-direction:column;text-align:center;justify-content:center}
 .hero img.hero-art{width:220px;height:auto;border-radius:22px;box-shadow:0 6px 18px #d9587a33}
 .hero img.hero-art{border-radius:50%;width:200px;border:4px solid #fff}
@@ -112,3 +112,10 @@ th{background:#FFF1DA}
 .hero h1.brandline{font-size:2.4rem}
 .brandline.sub{font-size:1.25rem;color:var(--text);font-weight:700;margin-top:-.2rem}
 @media (max-width:360px){.hero h1.brandline{font-size:2rem}}
+.theme-demo{display:flex;flex-direction:column;align-items:center;gap:.8rem;margin:1rem 0}
+.theme-demo .phone{width:min(260px,72vw);aspect-ratio:9/19.5;border-radius:34px;padding:10px;background:#3a2a30;box-shadow:0 10px 30px #d9587a44}
+.theme-demo .phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:26px;display:block;background:#222}
+.theme-demo button{font:inherit;cursor:pointer;border:2px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:.45rem .9rem;min-height:44px}
+.theme-demo button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+.theme-demo .seg{display:flex;gap:.4rem}
+.theme-btns{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem;max-width:520px}
